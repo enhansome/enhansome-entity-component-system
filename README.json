@@ -17,11 +17,11 @@
                 "id": 86337343,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-26T17:01:50Z",
+                "last_commit": "2026-11-30T15:11:31Z",
                 "open_issues": 12,
                 "owner": "skypjack",
                 "repo": "entt",
-                "stars": 13300,
+                "stars": 13299,
                 "topics": [
                   "architectural-patterns",
                   "cpp",
@@ -59,11 +59,11 @@
                 "id": 146155284,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T00:53:39Z",
-                "open_issues": 68,
+                "last_commit": "2026-12-01T01:32:02Z",
+                "open_issues": 65,
                 "owner": "SanderMertens",
                 "repo": "flecs",
-                "stars": 8873,
+                "stars": 8874,
                 "topics": [
                   "c99",
                   "cpp11",
@@ -99,11 +99,11 @@
                 "id": 37770961,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-30T00:10:08Z",
-                "open_issues": 116,
+                "last_commit": "2026-12-01T06:26:31Z",
+                "open_issues": 115,
                 "owner": "turanszkij",
                 "repo": "WickedEngine",
-                "stars": 7392,
+                "stars": 7396,
                 "topics": [
                   "audio",
                   "directx12",
@@ -140,7 +140,7 @@
                 "open_issues": 18,
                 "owner": "alecthomas",
                 "repo": "entityx",
-                "stars": 2344,
+                "stars": 2345,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:27:22.875Z"
@@ -258,7 +258,7 @@
                 "open_issues": 39,
                 "owner": "genaray",
                 "repo": "Arch",
-                "stars": 1884,
+                "stars": 1885,
                 "topics": [
                   "csharp",
                   "dotnet",
@@ -330,7 +330,7 @@
                 "open_issues": 46,
                 "owner": "friflo",
                 "repo": "Friflo.Engine.ECS",
-                "stars": 826,
+                "stars": 829,
                 "topics": [
                   "csharp",
                   "data-oriented",
@@ -366,7 +366,7 @@
                 "id": 235087834,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-17T10:00:42Z",
+                "last_commit": "2026-12-01T08:42:49Z",
                 "open_issues": 10,
                 "owner": "scellecs",
                 "repo": "morpeh",
@@ -425,7 +425,7 @@
                 "id": 596004844,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-26T13:10:36Z",
+                "last_commit": "2026-12-01T04:39:48Z",
                 "open_issues": 0,
                 "owner": "DCFApixels",
                 "repo": "DragonECS",
@@ -461,7 +461,7 @@
                 "open_issues": 1,
                 "owner": "chromealex",
                 "repo": "ME.BECS",
-                "stars": 259,
+                "stars": 260,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:27:22.875Z"
@@ -482,7 +482,7 @@
                 "open_issues": 11,
                 "owner": "nilpunch",
                 "repo": "massive-ecs",
-                "stars": 223,
+                "stars": 224,
                 "topics": [
                   "ecs",
                   "rollback-netcode"
@@ -683,10 +683,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-29T23:53:57Z",
-                "open_issues": 3605,
+                "open_issues": 3612,
                 "owner": "bevyengine",
                 "repo": "bevy",
-                "stars": 50098,
+                "stars": 50131,
                 "topics": [
                   "bevy",
                   "game-development",
@@ -1023,7 +1023,7 @@
                 "open_issues": 26,
                 "owner": "hmans",
                 "repo": "miniplex",
-                "stars": 1068,
+                "stars": 1070,
                 "topics": [
                   "ecs",
                   "entity-component-system",
@@ -1291,7 +1291,7 @@
                     "open_issues": 98,
                     "owner": "sschmid",
                     "repo": "Entitas",
-                    "stars": 7681,
+                    "stars": 7682,
                     "topics": [
                       "c-sharp",
                       "code-generation",
@@ -1888,11 +1888,11 @@
                     "id": 37770961,
                     "language": "C++",
                     "license": "MIT",
-                    "last_commit": "2026-11-30T00:10:08Z",
-                    "open_issues": 116,
+                    "last_commit": "2026-12-01T06:26:31Z",
+                    "open_issues": 115,
                     "owner": "turanszkij",
                     "repo": "WickedEngine",
-                    "stars": 7392,
+                    "stars": 7396,
                     "topics": [
                       "audio",
                       "directx12",
@@ -1925,11 +1925,11 @@
                     "id": 43295328,
                     "language": "C",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T18:23:27Z",
+                    "last_commit": "2026-11-30T17:57:55Z",
                     "open_issues": 47,
                     "owner": "amzeratul",
                     "repo": "halley",
-                    "stars": 3877,
+                    "stars": 3879,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:27:22.875Z"
@@ -2008,11 +2008,11 @@
                     "id": 164856783,
                     "language": "C++",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-29T20:38:52Z",
+                    "last_commit": "2026-11-30T20:54:11Z",
                     "open_issues": 30,
                     "owner": "gscept",
                     "repo": "nebula",
-                    "stars": 1107,
+                    "stars": 1109,
                     "topics": [
                       "classless-api",
                       "data-oriented-architecture",
@@ -2040,11 +2040,11 @@
                     "id": 64516740,
                     "language": "C++",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T02:58:10Z",
-                    "open_issues": 14,
+                    "last_commit": "2026-12-01T02:16:14Z",
+                    "open_issues": 16,
                     "owner": "doriaxengine",
                     "repo": "doriax",
-                    "stars": 967,
+                    "stars": 971,
                     "topics": [
                       "cross-platform",
                       "data-oriented-design",
@@ -2212,10 +2212,10 @@
                     "language": "Rust",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-29T23:53:57Z",
-                    "open_issues": 3605,
+                    "open_issues": 3612,
                     "owner": "bevyengine",
                     "repo": "bevy",
-                    "stars": 50098,
+                    "stars": 50131,
                     "topics": [
                       "bevy",
                       "game-development",
@@ -2243,7 +2243,7 @@
                     "open_issues": 281,
                     "owner": "AmbientRun",
                     "repo": "Ambient",
-                    "stars": 3909,
+                    "stars": 3910,
                     "topics": [
                       "3d-graphics",
                       "game-development",
@@ -2318,7 +2318,7 @@
                     "open_issues": 165,
                     "owner": "hexops",
                     "repo": "mach",
-                    "stars": 4867,
+                    "stars": 4868,
                     "topics": [
                       "composable",
                       "cross-platform",
@@ -2352,7 +2352,7 @@
                         "open_issues": 0,
                         "owner": "amethyst",
                         "repo": "amethyst",
-                        "stars": 8034,
+                        "stars": 8033,
                         "topics": [
                           "engine",
                           "game-engine",
@@ -2603,7 +2603,7 @@
                     "open_issues": 16,
                     "owner": "ConfettiFX",
                     "repo": "The-Forge",
-                    "stars": 5867,
+                    "stars": 5869,
                     "topics": [
                       "android",
                       "directx",
@@ -2735,7 +2735,7 @@
                 "open_issues": 1,
                 "owner": "abeimler",
                 "repo": "ecs_benchmark",
-                "stars": 309,
+                "stars": 308,
                 "topics": [
                   "benchmark",
                   "c-plus-plus",
@@ -2879,7 +2879,7 @@
                 "open_issues": 4,
                 "owner": "dbartolini",
                 "repo": "data-oriented-design",
-                "stars": 4518,
+                "stars": 4517,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:27:22.875Z"
@@ -2922,7 +2922,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:37:50.931Z",
+    "last_updated": "2026-12-01T09:04:56.673Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: A curated list of Entity-Component-System (ECS) libraries and resources",
@@ -2930,7 +2930,7 @@
       "id": 159918826,
       "language": "Python",
       "license": "Unlicense",
-      "last_commit": "2026-11-23T08:07:47Z",
+      "last_commit": "2026-11-30T08:08:08Z",
       "open_issues": 3,
       "owner": "jslee02",
       "repo": "awesome-entity-component-system",
