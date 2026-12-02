@@ -29,9 +29,9 @@ A curated list of Entity-Component-System (ECS) libraries and resources.
 
 #### C/C++
 
-* 🟢 [entt](https://github.com/skypjack/entt) ⭐ 13,299 | 🐛 12 | 🌐 C++ | 📅 2026-11-30 - Fast and reliable entity-component system. [⭐ 13.2k](https://github.com/skypjack/entt) ⭐ 13,299 | 🐛 12 | 🌐 C++ | 📅 2026-11-30
-* 🟢 [Flecs](https://github.com/SanderMertens/flecs) ⭐ 8,874 | 🐛 65 | 🌐 C | 📅 2026-12-01 - A Multithreaded Entity Component System written for C89 & C99. [⭐ 8.7k](https://github.com/SanderMertens/flecs) ⭐ 8,874 | 🐛 65 | 🌐 C | 📅 2026-12-01
-* 🟢 [WickedEngine's ECS](https://github.com/turanszkij/WickedEngine/blob/master/WickedEngine/wiECS.h) ⭐ 7,396 | 🐛 115 | 🌐 C++ | 📅 2026-12-01 - WickedEngine's ECS implementation. [⭐ 7.3k](https://github.com/turanszkij/WickedEngine) ⭐ 7,396 | 🐛 115 | 🌐 C++ | 📅 2026-12-01
+* 🟢 [entt](https://github.com/skypjack/entt) ⭐ 13,302 | 🐛 12 | 🌐 C++ | 📅 2026-12-01 - Fast and reliable entity-component system. [⭐ 13.2k](https://github.com/skypjack/entt) ⭐ 13,302 | 🐛 12 | 🌐 C++ | 📅 2026-12-01
+* 🟢 [Flecs](https://github.com/SanderMertens/flecs) ⭐ 8,876 | 🐛 64 | 🌐 C | 📅 2026-12-02 - A Multithreaded Entity Component System written for C89 & C99. [⭐ 8.7k](https://github.com/SanderMertens/flecs) ⭐ 8,876 | 🐛 64 | 🌐 C | 📅 2026-12-02
+* 🟢 [WickedEngine's ECS](https://github.com/turanszkij/WickedEngine/blob/master/WickedEngine/wiECS.h) ⭐ 7,401 | 🐛 113 | 🌐 C++ | 📅 2026-12-02 - WickedEngine's ECS implementation. [⭐ 7.3k](https://github.com/turanszkij/WickedEngine) ⭐ 7,401 | 🐛 113 | 🌐 C++ | 📅 2026-12-02
 * 🟡 [EntityX](https://github.com/alecthomas/entityx) ⭐ 2,345 | 🐛 18 | 🌐 C++ | 📅 2025-08-23 - Fast, type-safe C++ entity component system. [⭐ 2.3k](https://github.com/alecthomas/entityx) ⭐ 2,345 | 🐛 18 | 🌐 C++ | 📅 2025-08-23
 * 🟢 [pico\_ecs](https://github.com/empyreanx/pico_headers) ⭐ 569 | 🐛 2 | 🌐 C | 📅 2026-10-21 - Single-header and cross-platform ECS. [⭐ 564](https://github.com/empyreanx/pico_headers) ⭐ 569 | 🐛 2 | 🌐 C | 📅 2026-10-21
 * 🟢 [Gaia-ECS](https://github.com/richardbiely/gaia-ecs) ⭐ 138 | 🐛 5 | 🌐 C++ | 📅 2026-11-05 - Fast and type-safe C++17 archetype-based entity component system. [⭐ 134](https://github.com/richardbiely/gaia-ecs) ⭐ 138 | 🐛 5 | 🌐 C++ | 📅 2026-11-05
@@ -39,9 +39,9 @@ A curated list of Entity-Component-System (ECS) libraries and resources.
 
 #### C\#
 
-* 🟢 [Arch](https://github.com/genaray/Arch) ⭐ 1,885 | 🐛 39 | 🌐 C# | 📅 2026-11-27 - A high-performance Archetype & Chunks Entity Component System for game development and data-oriented programming. [⭐ 1.8k](https://github.com/genaray/Arch) ⭐ 1,885 | 🐛 39 | 🌐 C# | 📅 2026-11-27
+* 🟢 [Arch](https://github.com/genaray/Arch) ⭐ 1,885 | 🐛 39 | 🌐 C# | 📅 2026-12-02 - A high-performance Archetype & Chunks Entity Component System for game development and data-oriented programming. [⭐ 1.8k](https://github.com/genaray/Arch) ⭐ 1,885 | 🐛 39 | 🌐 C# | 📅 2026-12-02
 * 🟡 [Svelto.ECS](https://github.com/sebas77/Svelto.ECS) ⭐ 1,365 | 🐛 2 | 🌐 C# | 📅 2025-05-01 - Lightweight data oriented entity component system framework. [⭐ 1.4k](https://github.com/sebas77/Svelto.ECS) ⭐ 1,365 | 🐛 2 | 🌐 C# | 📅 2025-05-01
-* 🟢 [Friflo Engine ECS](https://github.com/friflo/Friflo.Engine.ECS) ⭐ 829 | 🐛 46 | 🌐 C# | 📅 2026-10-31 - ECS for .NET with focus on performance, cache locality and DX. [⭐ 785](https://github.com/friflo/Friflo.Engine.ECS) ⭐ 829 | 🐛 46 | 🌐 C# | 📅 2026-10-31
+* 🟢 [Friflo Engine ECS](https://github.com/friflo/Friflo.Engine.ECS) ⭐ 832 | 🐛 46 | 🌐 C# | 📅 2026-10-31 - ECS for .NET with focus on performance, cache locality and DX. [⭐ 785](https://github.com/friflo/Friflo.Engine.ECS) ⭐ 832 | 🐛 46 | 🌐 C# | 📅 2026-10-31
 * 🟡 [Morpeh](https://github.com/scellecs/morpeh) ⭐ 680 | 🐛 10 | 🌐 C# | 📅 2026-12-01 - ECS Framework for Unity Game Engine and .NET Platform. [⭐ 672](https://github.com/scellecs/morpeh) ⭐ 680 | 🐛 10 | 🌐 C# | 📅 2026-12-01
 * 🟢 [Fennecs](https://github.com/outfox/fennecs) ⭐ 483 | 🐛 10 | 🌐 C# | 📅 2026-10-20 - ... the tiny, tiny, high-energy Entity-Component System! [⭐ 470](https://github.com/outfox/fennecs) ⭐ 483 | 🐛 10 | 🌐 C# | 📅 2026-10-20
 * 🟢 [DragonECS](https://github.com/DCFApixels/DragonECS) ⭐ 341 | 🐛 0 | 🌐 C# | 📅 2026-12-01 - ECS for Unity and .NET. [⭐ 343](https://github.com/DCFApixels/DragonECS) ⭐ 341 | 🐛 0 | 🌐 C# | 📅 2026-12-01
@@ -65,15 +65,15 @@ A curated list of Entity-Component-System (ECS) libraries and resources.
 
 #### Rust
 
-* 🟢 [bevy\_ecs](https://github.com/bevyengine/bevy/tree/main/crates/bevy_ecs) ⭐ 50,131 | 🐛 3,612 | 🌐 Rust | 📅 2026-11-29 - Simple to use, ergonomic, fast, massively parallel, opinionated, and featureful written in Rust. [⭐ 48.9k](https://github.com/bevyengine/bevy) ⭐ 50,131 | 🐛 3,612 | 🌐 Rust | 📅 2026-11-29
+* 🟢 [bevy\_ecs](https://github.com/bevyengine/bevy/tree/main/crates/bevy_ecs) ⭐ 50,162 | 🐛 3,593 | 🌐 Rust | 📅 2026-12-02 - Simple to use, ergonomic, fast, massively parallel, opinionated, and featureful written in Rust. [⭐ 48.9k](https://github.com/bevyengine/bevy) ⭐ 50,162 | 🐛 3,593 | 🌐 Rust | 📅 2026-12-02
 * 🟡 [specs](https://github.com/amethyst/specs) ⭐ 2,618 | 🐛 48 | 🌐 Rust | 📅 2024-06-07 - Parallel entity component system written in Rust. [⭐ 2.6k](https://github.com/amethyst/specs) ⭐ 2,618 | 🐛 48 | 🌐 Rust | 📅 2024-06-07
-* 🟢 [hecs](https://github.com/Ralith/hecs) ⭐ 1,401 | 🐛 34 | 🌐 Rust | 📅 2026-11-11 - High-performance, minimalist entity-component-system. [⭐ 1.4k](https://github.com/Ralith/hecs) ⭐ 1,401 | 🐛 34 | 🌐 Rust | 📅 2026-11-11
-* 🟢 [shipyard](https://github.com/leudz/shipyard) ⭐ 895 | 🐛 7 | 🌐 Rust | 📅 2026-11-20 - Entity Component System written in Rust. [⭐ 891](https://github.com/leudz/shipyard) ⭐ 895 | 🐛 7 | 🌐 Rust | 📅 2026-11-20
+* 🟢 [hecs](https://github.com/Ralith/hecs) ⭐ 1,403 | 🐛 34 | 🌐 Rust | 📅 2026-11-11 - High-performance, minimalist entity-component-system. [⭐ 1.4k](https://github.com/Ralith/hecs) ⭐ 1,403 | 🐛 34 | 🌐 Rust | 📅 2026-11-11
+* 🟢 [shipyard](https://github.com/leudz/shipyard) ⭐ 896 | 🐛 7 | 🌐 Rust | 📅 2026-11-20 - Entity Component System written in Rust. [⭐ 891](https://github.com/leudz/shipyard) ⭐ 896 | 🐛 7 | 🌐 Rust | 📅 2026-11-20
 
 #### Go
 
 * 🟡 [ecs](https://github.com/EngoEngine/ecs) ⭐ 337 | 🐛 6 | 🌐 Go | 📅 2023-12-21 - A Go-implementation of the Entity-Component-System paradigm. [⭐ 338](https://github.com/EngoEngine/ecs) ⭐ 337 | 🐛 6 | 🌐 Go | 📅 2023-12-21
-* 🟢 [Ark](https://github.com/mlange-42/ark) ⭐ 313 | 🐛 9 | 🌐 Go | 📅 2026-11-17 - An archetype-based Entity Component System for Go. [⭐ 302](https://github.com/mlange-42/ark) ⭐ 313 | 🐛 9 | 🌐 Go | 📅 2026-11-17
+* 🟢 [Ark](https://github.com/mlange-42/ark) ⭐ 313 | 🐛 9 | 🌐 Go | 📅 2026-12-01 - An archetype-based Entity Component System for Go. [⭐ 302](https://github.com/mlange-42/ark) ⭐ 313 | 🐛 9 | 🌐 Go | 📅 2026-12-01
 
 #### Lua
 
@@ -111,11 +111,11 @@ A curated list of Entity-Component-System (ECS) libraries and resources.
 <details>
 <summary>Inactive (22): archived or no commits for 3+ years</summary>
 
-* [Entitas](https://github.com/sschmid/Entitas) ⭐ 7,682 | 🐛 98 | 🌐 C# | 📅 2023-12-30 - The Entity Component System Framework for C# and Unity. [⭐ 7.7k](https://github.com/sschmid/Entitas) ⭐ 7,682 | 🐛 98 | 🌐 C# | 📅 2023-12-30 · last commit 2023
+* [Entitas](https://github.com/sschmid/Entitas) ⭐ 7,684 | 🐛 98 | 🌐 C# | 📅 2023-12-30 - The Entity Component System Framework for C# and Unity. [⭐ 7.7k](https://github.com/sschmid/Entitas) ⭐ 7,684 | 🐛 98 | 🌐 C# | 📅 2023-12-30 · last commit 2023
 * [legion](https://github.com/amethyst/legion) ⭐ 1,724 | 🐛 96 | 🌐 Rust | 📅 2021-12-30 - High performance Rust ECS library. [⭐ 1.7k](https://github.com/amethyst/legion) ⭐ 1,724 | 🐛 96 | 🌐 Rust | 📅 2021-12-30 · last commit 2021
 * 💀 [ECSY](https://github.com/ecsyjs/ecsy) ⚠️ Archived - Entity Component System for javascript. [⭐ 1.2k](https://github.com/ecsyjs/ecsy) ⚠️ Archived · last commit 2025
 * [Artemis-odb](https://github.com/junkdog/artemis-odb) ⭐ 834 | 🐛 41 | 🌐 Java | 📅 2023-04-14 - A continuation of the popular Artemis ECS framework. [⭐ 832](https://github.com/junkdog/artemis-odb) ⭐ 834 | 🐛 41 | 🌐 Java | 📅 2023-04-14 · last commit 2021
-* [tiny-ecs](https://github.com/bakpakin/tiny-ecs) ⭐ 791 | 🐛 0 | 🌐 Lua | 📅 2023-03-15 - Entity Component System for Lua that's simple, flexible, and useful. [⭐ 789](https://github.com/bakpakin/tiny-ecs) ⭐ 791 | 🐛 0 | 🌐 Lua | 📅 2023-03-15 · last commit 2020
+* [tiny-ecs](https://github.com/bakpakin/tiny-ecs) ⭐ 792 | 🐛 0 | 🌐 Lua | 📅 2023-03-15 - Entity Component System for Lua that's simple, flexible, and useful. [⭐ 789](https://github.com/bakpakin/tiny-ecs) ⭐ 792 | 🐛 0 | 🌐 Lua | 📅 2023-03-15 · last commit 2020
 * [DefaultEcs](https://github.com/Doraku/DefaultEcs) ⭐ 766 | 🐛 20 | 🌐 C# | 📅 2024-03-01 - ECS for syntax and usage simplicity with maximum performance. [⭐ 765](https://github.com/Doraku/DefaultEcs) ⭐ 766 | 🐛 20 | 🌐 C# | 📅 2024-03-01 · last commit 2023
 * [Kengine](https://github.com/phisko/kengine) ⭐ 618 | 🐛 1 | 🌐 C++ | 📅 2023-03-10 - Game engine with an Entity-Component-System (ECS) architecture. [⭐ 618](https://github.com/phisko/kengine) ⭐ 618 | 🐛 1 | 🌐 C++ | 📅 2023-03-10 · last commit 2023
 * [ecst](https://github.com/vittorioromeo/ecst) ⭐ 488 | 🐛 14 | 🌐 C++ | 📅 2019-09-03 - Experimental C++14 multithreaded compile-time entity-compnent-system library. [⭐ 490](https://github.com/vittorioromeo/ecst) ⭐ 488 | 🐛 14 | 🌐 C++ | 📅 2019-09-03 · last commit 2018
@@ -144,12 +144,12 @@ A curated list of Entity-Component-System (ECS) libraries and resources.
 
 #### C++
 
-* 🟢 [WickedEngine](https://github.com/turanszkij/WickedEngine) ⭐ 7,396 | 🐛 115 | 🌐 C++ | 📅 2026-12-01 - 3D engine with modern graphics. [⭐ 7.3k](https://github.com/turanszkij/WickedEngine) ⭐ 7,396 | 🐛 115 | 🌐 C++ | 📅 2026-12-01
-* 🟢 [halley](https://github.com/amzeratul/halley) ⭐ 3,879 | 🐛 47 | 🌐 C | 📅 2026-11-30 - A lightweight game engine written in modern C++. [⭐ 3.9k](https://github.com/amzeratul/halley) ⭐ 3,879 | 🐛 47 | 🌐 C | 📅 2026-11-30
-* 🟢 [Lumos](https://github.com/jmorton06/Lumos) ⭐ 1,607 | 🐛 2 | 🌐 C++ | 📅 2026-11-10 - Cross-Platform C++ 2D/3D game engine. [⭐ 1.6k](https://github.com/jmorton06/Lumos) ⭐ 1,607 | 🐛 2 | 🌐 C++ | 📅 2026-11-10
+* 🟢 [WickedEngine](https://github.com/turanszkij/WickedEngine) ⭐ 7,401 | 🐛 113 | 🌐 C++ | 📅 2026-12-02 - 3D engine with modern graphics. [⭐ 7.3k](https://github.com/turanszkij/WickedEngine) ⭐ 7,401 | 🐛 113 | 🌐 C++ | 📅 2026-12-02
+* 🟢 [halley](https://github.com/amzeratul/halley) ⭐ 3,880 | 🐛 47 | 🌐 C | 📅 2026-12-01 - A lightweight game engine written in modern C++. [⭐ 3.9k](https://github.com/amzeratul/halley) ⭐ 3,880 | 🐛 47 | 🌐 C | 📅 2026-12-01
+* 🟢 [Lumos](https://github.com/jmorton06/Lumos) ⭐ 1,608 | 🐛 2 | 🌐 C++ | 📅 2026-11-10 - Cross-Platform C++ 2D/3D game engine. [⭐ 1.6k](https://github.com/jmorton06/Lumos) ⭐ 1,608 | 🐛 2 | 🌐 C++ | 📅 2026-11-10
 * 🟡 [MxEngine](https://github.com/asc-community/MxEngine) ⭐ 1,230 | 🐛 18 | 🌐 C++ | 📅 2024-04-06 - C++ open source 3D game engine. [⭐ 1.2k](https://github.com/asc-community/MxEngine) ⭐ 1,230 | 🐛 18 | 🌐 C++ | 📅 2024-04-06
-* 🟢 [nebula](https://github.com/gscept/nebula) ⭐ 1,109 | 🐛 30 | 🌐 C++ | 📅 2026-11-30 - Open-source and free-to-use modern C++ game engine. [⭐ 1.1k](https://github.com/gscept/nebula) ⭐ 1,109 | 🐛 30 | 🌐 C++ | 📅 2026-11-30
-* 🟢 [supernova](https://github.com/doriaxengine/doriax) ⭐ 971 | 🐛 16 | 🌐 C++ | 📅 2026-12-01 - Game engine for 2D and 3D projects with ECS and data-oriented design. [⭐ 866](https://github.com/supernovaengine/supernova) ⭐ 971 | 🐛 16 | 🌐 C++ | 📅 2026-12-01
+* 🟢 [nebula](https://github.com/gscept/nebula) ⭐ 1,109 | 🐛 30 | 🌐 C++ | 📅 2026-12-01 - Open-source and free-to-use modern C++ game engine. [⭐ 1.1k](https://github.com/gscept/nebula) ⭐ 1,109 | 🐛 30 | 🌐 C++ | 📅 2026-12-01
+* 🟢 [supernova](https://github.com/doriaxengine/doriax) ⭐ 978 | 🐛 15 | 🌐 C++ | 📅 2026-12-02 - Game engine for 2D and 3D projects with ECS and data-oriented design. [⭐ 866](https://github.com/supernovaengine/supernova) ⭐ 978 | 🐛 15 | 🌐 C++ | 📅 2026-12-02
 * 🟡 [Lina Engine](https://github.com/inanevin/LinaEngine) ⭐ 901 | 🐛 1 | 🌐 C++ | 📅 2025-10-08 - Modular, tiny and fast C++ game engine, aimed to develop 3D desktop games. [⭐ 899](https://github.com/inanevin/LinaEngine) ⭐ 901 | 🐛 1 | 🌐 C++ | 📅 2025-10-08
 * 🟢 [Nazara Engine](https://github.com/NazaraEngine/NazaraEngine) ⭐ 846 | 🐛 15 | 🌐 C++ | 📅 2026-11-26 - Cross-platform framework aimed at real-time applications requiring audio, 2D and 3D real-time rendering, network and more. [⭐ 843](https://github.com/NazaraEngine/NazaraEngine) ⭐ 846 | 🐛 15 | 🌐 C++ | 📅 2026-11-26
 * 🟢 [crown](https://github.com/dbartolini/crown) ⭐ 31 | 🐛 0 | 🌐 C++ | 📅 2026-11-24 - General purpose data-driven game engine. [⭐ 30](https://github.com/dbartolini/crown) ⭐ 31 | 🐛 0 | 🌐 C++ | 📅 2026-11-24
@@ -160,13 +160,13 @@ A curated list of Entity-Component-System (ECS) libraries and resources.
 
 #### Rust
 
-* 🟢 [Bevy](https://github.com/bevyengine/bevy) ⭐ 50,131 | 🐛 3,612 | 🌐 Rust | 📅 2026-11-29 - A refreshingly simple data-driven game engine built in Rust. [⭐ 48.9k](https://github.com/bevyengine/bevy) ⭐ 50,131 | 🐛 3,612 | 🌐 Rust | 📅 2026-11-29
+* 🟢 [Bevy](https://github.com/bevyengine/bevy) ⭐ 50,162 | 🐛 3,593 | 🌐 Rust | 📅 2026-12-02 - A refreshingly simple data-driven game engine built in Rust. [⭐ 48.9k](https://github.com/bevyengine/bevy) ⭐ 50,162 | 🐛 3,593 | 🌐 Rust | 📅 2026-12-02
 * 🟡 [Ambient](https://github.com/AmbientRun/Ambient) ⭐ 3,910 | 🐛 281 | 🌐 Rust | 📅 2025-01-07 - The multiplayer game engine. [⭐ 3.9k](https://github.com/AmbientRun/Ambient) ⭐ 3,910 | 🐛 281 | 🌐 Rust | 📅 2025-01-07
 * 🟢 [Bones](https://github.com/fishfolk/bones) ⭐ 322 | 🐛 69 | 🌐 Rust | 📅 2026-10-12 - An easy-to-use game engine for making real games. [⭐ 314](https://github.com/fishfolk/bones) ⭐ 322 | 🐛 69 | 🌐 Rust | 📅 2026-10-12
 
 #### Zig
 
-* 🟢 [mach](https://github.com/hexops/mach) ⭐ 4,868 | 🐛 165 | 🌐 Zig | 📅 2026-05-23 - Game engine & graphics toolkit for building high-performance, truly cross-platform, robust & modular games, visualizations, and desktop/mobile GUI apps. [⭐ 4.8k](https://github.com/hexops/mach) ⭐ 4,868 | 🐛 165 | 🌐 Zig | 📅 2026-05-23
+* 🟢 [mach](https://github.com/hexops/mach) ⭐ 4,869 | 🐛 165 | 🌐 Zig | 📅 2026-05-23 - Game engine & graphics toolkit for building high-performance, truly cross-platform, robust & modular games, visualizations, and desktop/mobile GUI apps. [⭐ 4.8k](https://github.com/hexops/mach) ⭐ 4,869 | 🐛 165 | 🌐 Zig | 📅 2026-05-23
 
 <details>
 <summary>Inactive (7): archived or no commits for 3+ years</summary>
@@ -187,8 +187,8 @@ A curated list of Entity-Component-System (ECS) libraries and resources.
 
 #### C++
 
-* 🟢 [The Forge](https://github.com/ConfettiFX/The-Forge) ⭐ 5,869 | 🐛 16 | 🌐 C++ | 📅 2026-08-27 - Cross-Platform Rendering Framework with support for PC Windows, Linux, Ray Tracing, macOS/iOS, Android, XBOX, PS4, PS5, Switch, Quest 2. [⭐ 5.7k](https://github.com/ConfettiFX/The-Forge) ⭐ 5,869 | 🐛 16 | 🌐 C++ | 📅 2026-08-27
-* 🟢 [bs::framework](https://github.com/GameFoundry/B3DFramework) ⭐ 1,948 | 🐛 2 | 🌐 C++ | 📅 2026-11-27 - Modern C++14 library for the development of real-time graphical applications. [⭐ 1.9k](https://github.com/GameFoundry/bsf) ⭐ 1,948 | 🐛 2 | 🌐 C++ | 📅 2026-11-27
+* 🟢 [The Forge](https://github.com/ConfettiFX/The-Forge) ⭐ 5,871 | 🐛 16 | 🌐 C++ | 📅 2026-08-27 - Cross-Platform Rendering Framework with support for PC Windows, Linux, Ray Tracing, macOS/iOS, Android, XBOX, PS4, PS5, Switch, Quest 2. [⭐ 5.7k](https://github.com/ConfettiFX/The-Forge) ⭐ 5,871 | 🐛 16 | 🌐 C++ | 📅 2026-08-27
+* 🟢 [bs::framework](https://github.com/GameFoundry/B3DFramework) ⭐ 1,948 | 🐛 2 | 🌐 C++ | 📅 2026-12-02 - Modern C++14 library for the development of real-time graphical applications. [⭐ 1.9k](https://github.com/GameFoundry/bsf) ⭐ 1,948 | 🐛 2 | 🌐 C++ | 📅 2026-12-02
 
 ### [Physics Libraries](#contents)
 
@@ -257,7 +257,7 @@ A curated list of Entity-Component-System (ECS) libraries and resources.
 
 *Related curated lists.*
 
-* [Entity Component System & Data Oriented Design](https://github.com/dbartolini/data-oriented-design) ⭐ 4,517 | 🐛 4 | 📅 2026-09-17
+* [Entity Component System & Data Oriented Design](https://github.com/dbartolini/data-oriented-design) ⭐ 4,515 | 🐛 4 | 📅 2026-09-17
 
 ### [References](#contents)
 
@@ -286,4 +286,4 @@ Contributions are very welcome! Please read the [contribution guidelines](https:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
